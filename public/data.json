@@ -1,0 +1,921 @@
+{
+    "kms": {
+        "sources": [
+            {
+                "id": "nikunja",
+                "name": "Nikunja",
+                "type": "source",
+                "children": [
+                    {
+                        "id": "assembler",
+                        "name": "Assembler",
+                        "type": "worker category",
+                        "children": [
+                            {
+                                "id": "carpenter",
+                                "name": "Carpenter",
+                                "type": "trade",
+                                "children": [
+                                    {
+                                        "id": "rahul-sharma",
+                                        "name": "Rahul Sharma",
+                                        "type": "worker",
+                                        "url": "5 years experience in furniture assembly."
+                                    },
+                                    {
+                                        "id": "suman-thapa",
+                                        "name": "Suman Thapa",
+                                        "type": "worker",
+                                        "url": "Expert in modular furniture."
+                                    },
+                                    {
+                                        "id": "ramesh-karki",
+                                        "name": "Ramesh Karki",
+                                        "type": "worker",
+                                        "url": "Wooden furniture specialist."
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "electrician",
+                                "name": "Electrician",
+                                "type": "trade",
+                                "children": [
+                                    {
+                                        "id": "prakash-joshi",
+                                        "name": "Prakash Joshi",
+                                        "type": "worker",
+                                        "url": "Certified electrician."
+                                    },
+                                    {
+                                        "id": "anish-karki",
+                                        "name": "Anish Karki",
+                                        "type": "worker",
+                                        "url": "Home appliance installation expert."
+                                    },
+                                    {
+                                        "id": "amit-verma",
+                                        "name": "Amit Verma",
+                                        "type": "worker",
+                                        "url": "Commercial electrical work."
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "plumber",
+                                "name": "Plumber",
+                                "type": "trade",
+                                "children": [
+                                    {
+                                        "id": "suraj-ghimire",
+                                        "name": "Suraj Ghimire",
+                                        "type": "worker",
+                                        "url": "Bathroom fitting expert."
+                                    },
+                                    {
+                                        "id": "deepak-sharma",
+                                        "name": "Deepak Sharma",
+                                        "type": "worker",
+                                        "url": "Pipeline maintenance."
+                                    },
+                                    {
+                                        "id": "hari-khadka",
+                                        "name": "Hari Khadka",
+                                        "type": "worker",
+                                        "url": "Residential plumbing."
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "painter",
+                                "name": "Painter",
+                                "type": "trade",
+                                "children": [
+                                    {
+                                        "id": "rohan-verma",
+                                        "name": "Rohan Verma",
+                                        "type": "worker",
+                                        "url": "Interior painter."
+                                    },
+                                    {
+                                        "id": "bikash-rai",
+                                        "name": "Bikash Rai",
+                                        "type": "worker",
+                                        "url": "Texture painting specialist."
+                                    },
+                                    {
+                                        "id": "nabin-shrestha",
+                                        "name": "Nabin Shrestha",
+                                        "type": "worker",
+                                        "url": "Commercial painter."
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "behive",
+                        "name": "Behive",
+                        "type": "assigned jobs",
+                        "children": [
+                            {
+                                "id": "ikea",
+                                "name": "IKEA",
+                                "type": "company",
+                                "url": "Furniture retail partner",
+                                "children": [
+                                    {
+                                        "id": "assemble-table",
+                                        "name": "Assemble Table",
+                                        "type": "job",
+                                        "children": [
+                                            {
+                                                "id": "assigned-rahul-sharma",
+                                                "name": "Rahul Sharma",
+                                                "type": "assigned worker",
+                                                "url": "Assigned to assemble dining table"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "id": "assemble-wardrobe",
+                                        "name": "Assemble Wardrobe",
+                                        "type": "job",
+                                        "children": [
+                                            {
+                                                "id": "assigned-suman-thapa",
+                                                "name": "Suman Thapa",
+                                                "type": "assigned worker",
+                                                "url": "Assigned to assemble modular wardrobe"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "id": "assemble-bookshelf",
+                                        "name": "Assemble Bookshelf",
+                                        "type": "job",
+                                        "children": [
+                                            {
+                                                "id": "assigned-ramesh-karki",
+                                                "name": "Ramesh Karki",
+                                                "type": "assigned worker",
+                                                "url": "Assigned to assemble wooden bookshelf"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "google",
+                                "name": "Google",
+                                "type": "company",
+                                "url": "Smart home services partner",
+                                "children": [
+                                    {
+                                        "id": "install-smart-display",
+                                        "name": "Install Smart Display",
+                                        "type": "job",
+                                        "children": [
+                                            {
+                                                "id": "assigned-prakash-joshi",
+                                                "name": "Prakash Joshi",
+                                                "type": "assigned worker",
+                                                "url": "Assigned for Nest Display installation"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "id": "washing-machine-installation",
+                                        "name": "Washing Machine Installation",
+                                        "type": "job",
+                                        "children": [
+                                            {
+                                                "id": "assigned-suraj-ghimire",
+                                                "name": "Suraj Ghimire",
+                                                "type": "assigned worker",
+                                                "url": "Assigned for washing machine installation"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "id": "install-smart-speaker",
+                                        "name": "Install Smart Speaker",
+                                        "type": "job",
+                                        "children": [
+                                            {
+                                                "id": "assigned-amit-verma",
+                                                "name": "Amit Verma",
+                                                "type": "assigned worker",
+                                                "url": "Assigned for Google Home setup"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "id": "smart-platform-installation",
+                                        "name": "Smart Platform Installation",
+                                        "type": "job",
+                                        "children": [
+                                            {
+                                                "id": "assigned-anish-karki",
+                                                "name": "Anish Karki",
+                                                "type": "assigned worker",
+                                                "url": "Assigned for smart platform installation"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "apple",
+                                "name": "Apple",
+                                "type": "company",
+                                "url": "Home automation partner",
+                                "children": [
+                                    {
+                                        "id": "homekit-installation",
+                                        "name": "HomeKit Installation",
+                                        "type": "job",
+                                        "children": [
+                                            {
+                                                "id": "assigned-hari-khadka",
+                                                "name": "Hari Khadka",
+                                                "type": "assigned worker",
+                                                "url": "Assigned for Apple HomeKit setup"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "id": "install-smart-lock",
+                                        "name": "Install Smart Lock",
+                                        "type": "job",
+                                        "children": [
+                                            {
+                                                "id": "assigned-rohan-verma",
+                                                "name": "Rohan Verma",
+                                                "type": "assigned worker",
+                                                "url": "Assigned for HomeKit smart lock installation"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "id": "install-homepod",
+                                        "name": "Install HomePod",
+                                        "type": "job",
+                                        "children": [
+                                            {
+                                                "id": "assigned-bikash-rai",
+                                                "name": "Bikash Rai",
+                                                "type": "assigned worker",
+                                                "url": "Assigned for Apple HomePod installation"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "roles",
+                        "name": "Roles & Access",
+                        "type": "roles",
+                        "children": [
+                            {
+                                "id": "role-owner",
+                                "name": "Owner / Admin",
+                                "type": "role",
+                                "children": [
+                                    {
+                                        "id": "owner-access-dashboard",
+                                        "name": "Full Dashboard Access",
+                                        "type": "access",
+                                        "url": "View all revenue, daily activity, ratings, and reports"
+                                    },
+                                    {
+                                        "id": "owner-access-workers",
+                                        "name": "Manage Workers",
+                                        "type": "access",
+                                        "url": "Add, update, and deactivate worker profiles"
+                                    },
+                                    {
+                                        "id": "owner-access-clients",
+                                        "name": "Manage Clients",
+                                        "type": "access",
+                                        "url": "View and manage client accounts (IKEA, Google, Apple, etc.)"
+                                    },
+                                    {
+                                        "id": "owner-access-jobs",
+                                        "name": "View All Jobs",
+                                        "type": "access",
+                                        "url": "See all assigned, in-progress, and completed jobs across Behive and internal"
+                                    },
+                                    {
+                                        "id": "owner-access-excel",
+                                        "name": "Excel Export",
+                                        "type": "access",
+                                        "url": "Export worker, job, and revenue data to Excel"
+                                    },
+                                    {
+                                        "id": "owner-access-hr",
+                                        "name": "HR & Job Openings",
+                                        "type": "access",
+                                        "url": "Manage job openings, applicants, and onboarding"
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "role-manager",
+                                "name": "Manager",
+                                "type": "role",
+                                "children": [
+                                    {
+                                        "id": "manager-access-allocate",
+                                        "name": "Allocate Jobs",
+                                        "type": "access",
+                                        "url": "Assign jobs from Behive or internal sources to assemblers"
+                                    },
+                                    {
+                                        "id": "manager-access-decline",
+                                        "name": "Decline / Reschedule Jobs",
+                                        "type": "access",
+                                        "url": "Only managers can decline or reschedule Behive jobs on behalf of assemblers"
+                                    },
+                                    {
+                                        "id": "manager-access-workers",
+                                        "name": "View Worker Status",
+                                        "type": "access",
+                                        "url": "See nearby assemblers, current assignments, and workload"
+                                    },
+                                    {
+                                        "id": "manager-access-issues",
+                                        "name": "Handle Customer Issues",
+                                        "type": "access",
+                                        "url": "View and resolve customer complaints and escalations"
+                                    },
+                                    {
+                                        "id": "manager-access-ratings",
+                                        "name": "View Ratings",
+                                        "type": "access",
+                                        "url": "Per-worker ratings and overall team performance"
+                                    },
+                                    {
+                                        "id": "manager-access-revenue",
+                                        "name": "View Revenue",
+                                        "type": "access",
+                                        "url": "Job-level and worker-level revenue and invoices"
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "role-assembler",
+                                "name": "Assembler / Worker",
+                                "type": "role",
+                                "children": [
+                                    {
+                                        "id": "assembler-access-jobs",
+                                        "name": "View Assigned Jobs",
+                                        "type": "access",
+                                        "url": "See their own assigned jobs, instructions, and job details"
+                                    },
+                                    {
+                                        "id": "assembler-access-status",
+                                        "name": "Update Job Status",
+                                        "type": "access",
+                                        "url": "Mark job as started, in-progress, or completed"
+                                    },
+                                    {
+                                        "id": "assembler-access-submit",
+                                        "name": "Submit Work",
+                                        "type": "access",
+                                        "url": "Submit completion via swipe, location check-in, and photos"
+                                    },
+                                    {
+                                        "id": "assembler-access-profile",
+                                        "name": "View Own Profile",
+                                        "type": "access",
+                                        "url": "View personal details, skill/trade type, and work history"
+                                    },
+                                    {
+                                        "id": "assembler-restriction-decline",
+                                        "name": "Cannot Decline Jobs Directly",
+                                        "type": "restriction",
+                                        "url": "Assemblers cannot decline Behive jobs directly — must go through manager via WhatsApp/email"
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "role-hr",
+                                "name": "HR",
+                                "type": "role",
+                                "children": [
+                                    {
+                                        "id": "hr-access-openings",
+                                        "name": "Manage Job Openings",
+                                        "type": "access",
+                                        "url": "Post and manage open roles for carpenter, electrician, plumber, painter, etc."
+                                    },
+                                    {
+                                        "id": "hr-access-applicants",
+                                        "name": "Manage Applicants",
+                                        "type": "access",
+                                        "url": "Review applications, update status (Applied, Shortlisted, Interview, Rejected)"
+                                    },
+                                    {
+                                        "id": "hr-access-onboarding",
+                                        "name": "Worker Onboarding",
+                                        "type": "access",
+                                        "url": "Add newly hired workers to the system with trade, skills, and contact details"
+                                    },
+                                    {
+                                        "id": "hr-access-worker-update",
+                                        "name": "Update Worker Info",
+                                        "type": "access",
+                                        "url": "Edit worker profile details, skills, and employment status"
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "role-customer",
+                                "name": "Customer (End User)",
+                                "type": "role",
+                                "children": [
+                                    {
+                                        "id": "customer-access-review",
+                                        "name": "Submit Review / Rating",
+                                        "type": "access",
+                                        "url": "Rate the assembler and job quality after completion"
+                                    },
+                                    {
+                                        "id": "customer-access-complaint",
+                                        "name": "File Complaint",
+                                        "type": "access",
+                                        "url": "Submit complaints or issues about a job or worker"
+                                    },
+                                    {
+                                        "id": "customer-access-reschedule",
+                                        "name": "Request Reschedule",
+                                        "type": "access",
+                                        "url": "Request to change appointment time"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "portals",
+                        "name": "Portals & Websites",
+                        "type": "portals",
+                        "children": [
+                            {
+                                "id": "portal-admin",
+                                "name": "Admin Dashboard",
+                                "type": "portal",
+                                "url": "Internal portal for Owner and Manager. Daily activity, revenue, worker ratings, job overview, customer issues.",
+                                "children": [
+                                    {
+                                        "id": "admin-feat-daily",
+                                        "name": "Daily Activity",
+                                        "type": "feature",
+                                        "url": "Work done today across all assemblers"
+                                    },
+                                    {
+                                        "id": "admin-feat-revenue",
+                                        "name": "Revenue & Invoices",
+                                        "type": "feature",
+                                        "url": "Per-worker and overall revenue tracking"
+                                    },
+                                    {
+                                        "id": "admin-feat-ratings",
+                                        "name": "Worker Ratings",
+                                        "type": "feature",
+                                        "url": "Individual and overall assembler performance"
+                                    },
+                                    {
+                                        "id": "admin-feat-issues",
+                                        "name": "Customer Issues",
+                                        "type": "feature",
+                                        "url": "View and resolve open complaints"
+                                    },
+                                    {
+                                        "id": "admin-feat-excel",
+                                        "name": "Excel Export",
+                                        "type": "feature",
+                                        "url": "Export data for external reporting"
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "portal-worker",
+                                "name": "Worker Portal",
+                                "type": "portal",
+                                "url": "Portal for assemblers to view assigned jobs, update status, and submit completed work.",
+                                "children": [
+                                    {
+                                        "id": "worker-feat-jobs",
+                                        "name": "My Jobs",
+                                        "type": "feature",
+                                        "url": "Assigned jobs with instructions and client details"
+                                    },
+                                    {
+                                        "id": "worker-feat-status",
+                                        "name": "Status Updates",
+                                        "type": "feature",
+                                        "url": "Mark job as started / in-progress / done"
+                                    },
+                                    {
+                                        "id": "worker-feat-submit",
+                                        "name": "Submit Work",
+                                        "type": "feature",
+                                        "url": "Swipe to complete, location check-in, photo upload"
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "portal-customer",
+                                "name": "Customer Portal",
+                                "type": "portal",
+                                "url": "Portal for end customers (client's customers) to submit reviews, complaints, and reschedule requests.",
+                                "children": [
+                                    {
+                                        "id": "cust-feat-review",
+                                        "name": "Review & Rating",
+                                        "type": "feature",
+                                        "url": "Rate the job and assembler quality"
+                                    },
+                                    {
+                                        "id": "cust-feat-complaint",
+                                        "name": "File Complaint",
+                                        "type": "feature",
+                                        "url": "Submit issues about a job or worker"
+                                    },
+                                    {
+                                        "id": "cust-feat-reschedule",
+                                        "name": "Reschedule",
+                                        "type": "feature",
+                                        "url": "Request to change appointment time"
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "portal-public",
+                                "name": "Public Website",
+                                "type": "portal",
+                                "url": "Public-facing site where new clients discover Nikunja Seva, view services, and make contact.",
+                                "children": [
+                                    {
+                                        "id": "public-feat-services",
+                                        "name": "Services Overview",
+                                        "type": "feature",
+                                        "url": "List of assembler trades and capabilities"
+                                    },
+                                    {
+                                        "id": "public-feat-contact",
+                                        "name": "Contact / Enquiry",
+                                        "type": "feature",
+                                        "url": "Form for new clients to reach out"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": "aryaghat",
+                "name": "Aryaghat",
+                "type": "source",
+                "children": [
+                    {
+                        "id": "spiritual",
+                        "name": "Spiritual Items",
+                        "type": "category",
+                        "children": [
+                            {
+                                "id": "rudraksha",
+                                "name": "Rudraksha Mala",
+                                "type": "product",
+                                "children": [
+                                    {
+                                        "id": "rudraksha-price",
+                                        "name": "Price",
+                                        "type": "detail",
+                                        "url": "₹700"
+                                    },
+                                    {
+                                        "id": "seller-hari",
+                                        "name": "Hari Prasad",
+                                        "type": "seller",
+                                        "url": "Premium Rudraksha seller."
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "lamp",
+                                "name": "Prayer Lamp",
+                                "type": "product",
+                                "children": [
+                                    {
+                                        "id": "lamp-price",
+                                        "name": "Price",
+                                        "type": "detail",
+                                        "url": "₹250"
+                                    },
+                                    {
+                                        "id": "seller-sita",
+                                        "name": "Sita Devi",
+                                        "type": "seller",
+                                        "url": "Brass lamp seller."
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "flowers",
+                        "name": "Flowers",
+                        "type": "category",
+                        "children": [
+                            {
+                                "id": "marigold",
+                                "name": "Marigold Garland",
+                                "type": "product",
+                                "children": [
+                                    {
+                                        "id": "marigold-price",
+                                        "name": "Price",
+                                        "type": "detail",
+                                        "url": "₹120"
+                                    },
+                                    {
+                                        "id": "seller-gopal",
+                                        "name": "Gopal Sharma",
+                                        "type": "seller",
+                                        "url": "Fresh flower supplier."
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "lotus",
+                                "name": "Lotus Flower",
+                                "type": "product",
+                                "children": [
+                                    {
+                                        "id": "lotus-price",
+                                        "name": "Price",
+                                        "type": "detail",
+                                        "url": "₹60"
+                                    },
+                                    {
+                                        "id": "seller-nabin",
+                                        "name": "Nabin KC",
+                                        "type": "seller",
+                                        "url": "Temple flower vendor."
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "offerings",
+                        "name": "Temple Offerings",
+                        "type": "category",
+                        "children": [
+                            {
+                                "id": "coconut",
+                                "name": "Coconut",
+                                "type": "product",
+                                "children": [
+                                    {
+                                        "id": "coconut-price",
+                                        "name": "Price",
+                                        "type": "detail",
+                                        "url": "₹50"
+                                    },
+                                    {
+                                        "id": "seller-krishna",
+                                        "name": "Krishna Thapa",
+                                        "type": "seller",
+                                        "url": "Fresh coconut supplier."
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "prasad",
+                                "name": "Prasad Box",
+                                "type": "product",
+                                "children": [
+                                    {
+                                        "id": "prasad-price",
+                                        "name": "Price",
+                                        "type": "detail",
+                                        "url": "₹150"
+                                    },
+                                    {
+                                        "id": "seller-anil",
+                                        "name": "Anil Joshi",
+                                        "type": "seller",
+                                        "url": "Temple prasad supplier."
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": "job-openings",
+                "name": "Job Openings",
+                "type": "platform",
+                "children": [
+                    {
+                        "id": "carpenter-role",
+                        "name": "Carpenter",
+                        "type": "job role",
+                        "children": [
+                            {
+                                "id": "carpenter-applicant-rahul",
+                                "name": "Rahul Sharma",
+                                "type": "Applied",
+                                "url": "4 years carpentry experience"
+                            },
+                            {
+                                "id": "carpenter-applicant-hari",
+                                "name": "Hari Khadka",
+                                "type": "Shortlisted",
+                                "url": "Interview scheduled"
+                            },
+                            {
+                                "id": "carpenter-applicant-ramesh",
+                                "name": "Ramesh Karki",
+                                "type": "Rejected",
+                                "url": "Position closed"
+                            }
+                        ]
+                    },
+                    {
+                        "id": "electrician-role",
+                        "name": "Electrician",
+                        "type": "job role",
+                        "children": [
+                            {
+                                "id": "electrician-applicant-prakash",
+                                "name": "Prakash Joshi",
+                                "type": "Applied",
+                                "url": "Licensed electrician"
+                            },
+                            {
+                                "id": "electrician-applicant-amit",
+                                "name": "Amit Verma",
+                                "type": "Interview Scheduled",
+                                "url": "Technical round pending"
+                            },
+                            {
+                                "id": "electrician-applicant-anish",
+                                "name": "Anish Karki",
+                                "type": "Shortlisted",
+                                "url": "5 years field experience"
+                            }
+                        ]
+                    },
+                    {
+                        "id": "plumber-role",
+                        "name": "Plumber",
+                        "type": "job role",
+                        "children": [
+                            {
+                                "id": "plumber-applicant-suraj",
+                                "name": "Suraj Ghimire",
+                                "type": "Applied",
+                                "url": "Residential plumbing specialist"
+                            },
+                            {
+                                "id": "plumber-applicant-deepak",
+                                "name": "Deepak Sharma",
+                                "type": "Applied",
+                                "url": "Commercial plumbing experience"
+                            },
+                            {
+                                "id": "plumber-applicant-hari",
+                                "name": "Hari Khadka",
+                                "type": "Shortlisted",
+                                "url": "Available immediately"
+                            }
+                        ]
+                    },
+                    {
+                        "id": "painter-role",
+                        "name": "Painter",
+                        "type": "job role",
+                        "children": [
+                            {
+                                "id": "painter-applicant-rohan",
+                                "name": "Rohan Verma",
+                                "type": "Applied",
+                                "url": "Interior painting specialist"
+                            },
+                            {
+                                "id": "painter-applicant-bikash",
+                                "name": "Bikash Rai",
+                                "type": "Interview Scheduled",
+                                "url": "Portfolio under review"
+                            },
+                            {
+                                "id": "painter-applicant-nabin",
+                                "name": "Nabin Shrestha",
+                                "type": "Applied",
+                                "url": "Commercial painting experience"
+                            }
+                        ]
+                    },
+                    {
+                        "id": "washing-machine-installer-role",
+                        "name": "Washing Machine Installer",
+                        "type": "job role",
+                        "children": [
+                            {
+                                "id": "washing-applicant-suraj",
+                                "name": "Suraj Ghimire",
+                                "type": "Applied",
+                                "url": "7 years appliance installation"
+                            },
+                            {
+                                "id": "washing-applicant-anish",
+                                "name": "Anish Karki",
+                                "type": "Applied",
+                                "url": "Certified technician"
+                            },
+                            {
+                                "id": "washing-applicant-rohan",
+                                "name": "Rohan Verma",
+                                "type": "Shortlisted",
+                                "url": "Interview tomorrow"
+                            }
+                        ]
+                    },
+                    {
+                        "id": "smart-display-installer-role",
+                        "name": "Smart Display Installer",
+                        "type": "job role",
+                        "children": [
+                            {
+                                "id": "display-applicant-prakash",
+                                "name": "Prakash Joshi",
+                                "type": "Applied",
+                                "url": "IoT installation expert"
+                            },
+                            {
+                                "id": "display-applicant-amit",
+                                "name": "Amit Verma",
+                                "type": "Shortlisted",
+                                "url": "Final technical round"
+                            }
+                        ]
+                    },
+                    {
+                        "id": "smart-platform-installer-role",
+                        "name": "Smart Platform Installer",
+                        "type": "job role",
+                        "children": [
+                            {
+                                "id": "platform-applicant-rahul",
+                                "name": "Rahul Sharma",
+                                "type": "Applied",
+                                "url": "Platform deployment experience"
+                            },
+                            {
+                                "id": "platform-applicant-suraj",
+                                "name": "Suraj Ghimire",
+                                "type": "Applied",
+                                "url": "IoT systems installation"
+                            },
+                            {
+                                "id": "platform-applicant-bikash",
+                                "name": "Bikash Rai",
+                                "type": "Interview Scheduled",
+                                "url": "Technical assessment pending"
+                            }
+                        ]
+                    },
+                    {
+                        "id": "homekit-technician-role",
+                        "name": "HomeKit Technician",
+                        "type": "job role",
+                        "children": [
+                            {
+                                "id": "homekit-applicant-hari",
+                                "name": "Hari Khadka",
+                                "type": "Applied",
+                                "url": "Apple ecosystem specialist"
+                            },
+                            {
+                                "id": "homekit-applicant-anish",
+                                "name": "Anish Karki",
+                                "type": "Shortlisted",
+                                "url": "Home automation expert"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}
